@@ -1,0 +1,1 @@
+# Stuck-Pixel-Fixer
